@@ -1,5 +1,6 @@
+# Checklist - Pesquisa de Provedores de Divulgação
 
-#### Pesquisa de Provedores de Divulgação e Impulsionamento
+**Responsável:** Frantchesco (Designer)
 
 **Objetivo:** Entender quais plataformas servem para divulgação, como impulsionar anúncios e custos associados.
 
@@ -60,11 +61,3 @@
   - [ ] Documentar recomendações de budget inicial
   - [ ] Definir prioridades de implementação
   - [ ] Preparar apresentação de findings para equipe
-
-### Carioca Tech (Empresa)
-
-| Dia       | Tarefas                                       | Subtarefas                                           |
-|-----------|----------------------------------------------|-----------------------------------------------------|
-| Dia 1    | Fornecer informações e feedback                    | - Enviar detalhes dos produtos<br>- Avaliar posts publicados                                |
-| Dia 5    | Validar e aprovar posts finais                   | - Verificar se o design e as informações estão corretos<br>- Dar o OK para publicação final              |
-

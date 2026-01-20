@@ -9,7 +9,7 @@
 | Dia 1-2  | Configurar autenticação com a API do Instagram                      | - Obter credenciais e tokens<br>- Testar login via API                              |
 | Dia 3-4  | Implementar endpoint para postagem automatizada no Instagram | - Criar rota no FastAPI<br>- Garantir que dados do produto sejam convertidos em post                      |
 
-### Francesco (Designer)
+### Frantchesco (Designer)
 
 | Dia       | Tarefas                                      | Subtarefas                                           |
 |-----------|---------------------------------------------|-----------------------------------------------------|
